@@ -95,8 +95,8 @@ class Cockpit < Formula
 
   def caveats
     <<~EOS
-      One-time wiring (statusLine + Claude Code hooks/commands) is not done by
-      brew. Run it once after install:
+      One-time Claude Code wiring is not done by brew. Run it once after
+      install:
         cockpit setup
 
       Before uninstalling, remove those ~/.claude entries (brew leaves them):
