@@ -22,8 +22,8 @@ class Cockpit < Formula
 
   desc "Git-worktree workspaces for cmux/limux, aligned to GitHub PRs"
   homepage "https://github.com/khivi/cockpit"
-  url "https://github.com/khivi/cockpit/archive/refs/tags/v7.1.2.tar.gz"
-  sha256 "beb3b30cbdf0b3047dc44637360e0637e914d1d4a55ee671b3a60b57b7ef5791"
+  url "https://github.com/khivi/cockpit/archive/refs/tags/v7.1.3.tar.gz"
+  sha256 "4c688cc979ad16ae8669e2a1feeaeb57eb0ab0bc998a32c8a5cc57fd13ab2685"
   license "MIT"
 
   depends_on "gh"
